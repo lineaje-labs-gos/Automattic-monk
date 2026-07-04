@@ -1,7 +1,7 @@
 {
   "name": "monk",
   "description": "The wise MongoDB API",
-  "version": "6.0.6",
+  "version": "6.0.6-lineaje-01",
   "main": "lib/monk.js",
   "types": "./index.d.ts",
   "keywords": [
@@ -16,7 +16,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git://github.com/Automattic/monk.git"
+    "url": "https://github.com/lineaje-labs-gos/Automattic-monk"
   },
   "dependencies": {
     "debug": "*",
@@ -49,6 +49,12 @@
     "nyc": "^10.3.2"
   },
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "scripts": {
     "test": "make test",
     "coverage": "nyc report --reporter=text-lcov > coverage.lcov && codecov"
