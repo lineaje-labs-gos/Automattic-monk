@@ -20,7 +20,7 @@
   },
   "dependencies": {
     "debug": "*",
-    "mongodb": "^2.1.18",
+    "mongodb": ">=3.7.4",
     "monk-middleware-cast-ids": "^0.2.1",
     "monk-middleware-fields": "^0.2.0",
     "monk-middleware-handle-callback": "^0.2.0",
@@ -63,5 +63,13 @@
     "include": [
       "lib/**"
     ]
+  },
+  "overrides": {
+    "mongodb": ">=3.7.4",
+    "bson": ">=1.1.6"
+  },
+  "resolutions": {
+    "mongodb": ">=3.7.4",
+    "bson": ">=1.1.6"
   }
 }
